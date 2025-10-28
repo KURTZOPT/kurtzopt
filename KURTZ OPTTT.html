@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Kurtz Optimizer - Aumente Seu FPS</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+  body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: radial-gradient(circle at top, #000 0%, #001133 100%);
+    color: white;
+    text-align: center;
+  }
+
+  header {
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: rgba(0, 10, 30, 0.6);
+    color: white;
+  }
+
+  h1 {
+    color: #00ccff;
+    font-size: 3em;
+    margin: 0 20px;
+    text-shadow: 0 0 15px #0099cc;
+  }
+
+  p {
+    margin: 15px 20px 30px;
+    font-size: 1.2em;
+  }
+
+  .botao {
+    background: linear-gradient(90deg, #00ccff, #0066ff);
+    color: black;
+    padding: 15px 30px;
+    border-radius: 12px;
+    font-size: 1.2em;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.4s;
+    box-shadow: 0 0 15px #00ccff80;
+  }
+
+  .botao:hover {
+    background: linear-gradient(90deg, #0099cc, #0033cc);
+    color: white;
+    transform: scale(1.05);
+  }
+
+  section {
+    margin: 60px auto;
+    max-width: 950px;
+    background: rgba(0, 0, 30, 0.5);
+    padding: 30px;
+    border-radius: 15px;
+  }
+
+  .membro {
+    display: flex;
+    align-items: center;
+    background: rgba(0, 10, 40, 0.7);
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 15px;
+    flex-wrap: wrap;
+  }
+
+  .membro img {
+    width: 180px;
+    border-radius: 15px;
+    margin-right: 20px;
+  }
+
+  .texto {
+    flex: 1;
+    text-align: left;
+    min-width: 250px;
+  }
+
+  h2 {
+    color: #00ccff;
+    margin-bottom: 15px;
+    font-size: 2em;
+  }
+
+  #soundCloudPlayer {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 300px;
+    height: 80px;
+    border: none;
+    border-radius: 15px;
+    background: rgba(0,0,0,0.7);
+  }
+</style>
+</head>
+<body>
+  <header>
+    <h1>Aumente Seu FPS!</h1>
+    <p>Entre no nosso servidor e descubra como otimizar seu PC!</p>
+    <a class="botao" href="https://discord.gg/eh7qzSdqCp" target="_blank">Entrar no Discord</a>
+  </header>
+
+  <section>
+    <h2>Sobre a Otimização</h2>
+    <p>
+      Nossa otimização foi criada para quem busca mais desempenho, estabilidade e fluidez nos jogos. Ela ajuda a resolver problemas de <strong>input lag</strong>,
+      aumenta os <strong>FPS</strong>, desativa processos e serviços inúteis, e melhora o uso da sua <strong>CPU e GPU</strong>.
+    </p>
+    <p>
+      Criamos esse projeto com o objetivo de ajudar jogadores e usuários que querem extrair o máximo de seus PCs sem complicações. Nossa equipe trabalha para garantir a melhor experiência possível!
+    </p>
+  </section>
+
+  <section>
+    <h2>Equipe Kurtz Optimizer</h2>
+
+    <div class="membro">
+      <img src="https://i.postimg.cc/94p7vbb5/image.png" alt="Kurtz">
+      <div class="texto">
+        <h3>Kurtz Optimizer - Dono</h3>
+        <p>Especializado em desenvolvimento de softwares otimizadores de sistemas. Criador do Kurtz Optimizer, com paixão por desempenho, FPS e por ajudar pessoas a tirarem o máximo de seus PCs.</p>
+      </div>
+    </div>
+
+    <div class="membro">
+      <img src="https://i.postimg.cc/CdtqTzG1/image.png" alt="Nando">
+      <div class="texto">
+        <h3>Nando - Administrador</h3>
+        <p>Focado na tranquilidade, rapidez e sucesso do server.</p>
+      </div>
+    </div>
+
+    <div class="membro">
+      <img src="https://i.postimg.cc/nMYq7HBL/image.png" alt="Dark">
+      <div class="texto">
+        <h3>Dark - Administrador</h3>
+        <p>Wallpapers fodas, jogos sensacionais e marcantes sem vírus a sua disposição!</p>
+      </div>
+    </div>
+
+    <div class="membro">
+      <img src="https://i.postimg.cc/kDV2cq06/image.png" alt="Moulin">
+      <div class="texto">
+        <h3>Moulin - Administrador</h3>
+        <p>Suporte geral e apoio ao servidor, tirando a dúvida de cada membro com disposição.</p>
+      </div>
+    </div>
+
+    <div class="membro">
+      <img src="https://i.postimg.cc/ZBW5VxMh/image.png" alt="Kyoshi">
+      <div class="texto">
+        <h3>Kyoshi - Administrador</h3>
+        <p>Focado em performance e estilo. Sempre no código, sempre no controle. Especialista em transformar linhas de HTML e JavaScript em algo real. Parte da equipe que faz acontecer sem muito papo, só resultado ⚡</p>
+      </div>
+    </div>
+
+    <div class="membro">
+      <img src="https://i.postimg.cc/Z9Rb5LZ5/image.png" alt="Youz">
+      <div class="texto">
+        <h3>Youz - Otimizador e Administrador</h3>
+        <p>Apaixonado por desempenho, estabilidade e máxima performance. Sempre em busca das melhores configurações para extrair o máximo potencial de cada sistema.</p>
+      </div>
+    </div>
+
+    <div class="membro">
+      <img src="https://i.postimg.cc/K1cF05K2/image.png" alt="TH">
+      <div class="texto">
+        <h3>TH - Administrador</h3>
+        <p>Focado em melhorar cada canto do servidor e divertindo membros com seu jeito de ser!</p>
+      </div>
+    </div>
+  </section>
+
+  <iframe
+    id="soundCloudPlayer"
+    scrolling="no"
+    frameborder="no"
+    allow="autoplay"
+    src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/lofi_chill/sets/lofi-chill&color=%2300ccff&auto_play=false"
+  ></iframe>
+</body>
+</html>
